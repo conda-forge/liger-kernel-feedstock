@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.8.5"
+  version: "0.8.6"
 
 package:
   name: liger-kernel
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/liger-kernel/liger_kernel-${{ version }}.tar.gz
-  sha256: 4e8f8f611a8ad735c37c989410d09820bb08881f131851a3967c34baa7889d66
+  sha256: 0c342b62269d6bdc322a5666bed80325710b7bbc017188d98600f645b042409e
 
 build:
   number: 0
